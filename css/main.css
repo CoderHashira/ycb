@@ -322,6 +322,51 @@ a:hover {
     }
 }
 
+
+/* ================= HAMBURGER MENU ================= */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+    height: 3px;
+    width: 100%;
+    background-color: white;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Active state when menu is open */
+.nav-list.active {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    position: absolute;
+    top: 60px; /* below navbar */
+    left: 0;
+    width: 100%;
+    background-color: #2C2D32;
+    padding: 20px 0;
+    z-index: 999;
+}
+
+/* Hamburger animation */
+.hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+}
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+}
+
 /* ================= RESPONSIVE ================= */
 @media (max-width: 768px) {
 
@@ -341,5 +386,25 @@ a:hover {
     .team-container {
         flex-direction: column;
         text-align: center;
+    }
+
+        .nav-list {
+        display: none; /* hide original nav on small screens */
+        width: 100%;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-item {
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .nav-item a {
+        display: block;
+        width: 100%;
     }
 }
