@@ -1,0 +1,94 @@
+/* Container for all products */
+.store-items {
+    display: flex;
+    flex-wrap: wrap;       /* Allow cards to wrap on small screens */
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    box-sizing: border-box;
+}
+
+/* Individual product card */
+.store-item {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    width: 250px;           /* Fixed width */
+    height: 400px;          /* Fixed height for all cards */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background-color: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+    overflow: hidden;
+}
+
+/* Hover effect */
+.store-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(128,0,128,0.3);
+}
+
+/* Product image */
+.store-item img {
+    width: 100%;
+    height: 150px;           /* Fixed image area */
+    object-fit: cover;       /* Ensures image fills container nicely */
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Product title */
+.store-item h4 {
+    font-size: 1.1rem;
+    margin: 10px 0 5px;
+    flex-shrink: 0;
+}
+
+/* Price */
+.store-item p.price {
+    font-weight: bold;
+    color: #4b0082;  /* Dark purple */
+    margin-bottom: 5px;
+    flex-shrink: 0;
+}
+
+/* Description */
+.store-item p.description {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Pushes button to bottom */
+}
+
+/* Action button */
+.store-item .action-buttons button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #800080;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.store-item .action-buttons button:hover {
+    background-color: #a020f0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .store-item {
+        width: 45%;
+        height: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .store-item {
+        width: 90%;
+        height: 400px;
+    }
+}
