@@ -1,0 +1,345 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Ensure full height layout works correctly */
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= NAVBAR ================= */
+header {
+    background-color: #2C2D32;
+}
+
+.navbar {
+    padding: 10px 20px;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.logo {
+    margin-right: auto;
+}
+
+.logo img {
+    width: 100px;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #00bfff;
+}
+
+/* ================= HERO ================= */
+.hero-section {
+    height: 700px;
+    background: url('../images/hero.jpg') center/cover no-repeat;
+    position: relative;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    text-align: center;
+    color: white;
+
+    animation: fadeIn 1.5s ease;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #00bfff;
+    color: white;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    color: white;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* ================= SERVICES ================= */
+.services {
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #2C2D32;
+}
+
+.services-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    width: 300px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.service-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    margin: 20px 0 10px;
+    color: #00bfff;
+}
+
+.service-card p {
+    padding: 0 20px 20px;
+    color: #555;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+/* ================= TEAM (CLEAN ORIGINAL STYLE) ================= */
+.team {
+    padding: 60px 20px;
+    background-color: white;
+}
+
+.team-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.team-image {
+    flex: 1;
+}
+
+.team-image img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.team-content {
+    flex: 1;
+}
+
+.team-content h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #2C2D32;
+}
+
+.team-content p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ================= CONTACT (LIGHT GREY FULL PAGE) ================= */
+/* Shared full-page center layout */
+.contact-full,
+.auth {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #f5f5f5;
+
+    /* THIS FIXES THE WHITESPACE + TRUE CENTERING */
+    min-height: calc(100vh - 120px); 
+}
+
+/* Form box */
+.contact-form {
+    width: 100%;
+    max-width: 400px;
+
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    animation: fadeUp 1s ease;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: #2C2D32;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: #00bfff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ================= LOGIN (LIGHT GREY FULL PAGE) ================= */
+.auth {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #f5f5f5; /* ✅ FIXED */
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 400px;
+
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    animation: fadeUp 1s ease;
+}
+
+.auth-container h2 {
+    margin-bottom: 20px;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #2C2D32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+    .nav-list {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero-section {
+        height: 500px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .team-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
